@@ -1,0 +1,14 @@
+programa {
+  funcao inicio() {
+    real n1, n2, media
+
+    escreva("digite sua primeira nota: ")
+    leia(n1)
+    escreva("digite sua segunda nota: ")
+    leia(n2)
+    media= n1+n2/2
+    escreva("a média do aluno é: ", media)
+
+
+  }
+}
